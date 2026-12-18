@@ -147,7 +147,7 @@
   </g>
 
   <!-- ── TYPOGRAPHY (Editorial Megacorp Layout) ── -->
-  <line x1="480" y1="65" x2="480" y2="245" stroke="#E2E5EB" stroke-width="1"/>
+  <line x1="480" y1="65" x2="480" y2="255" stroke="#E2E5EB" stroke-width="1"/>
 
   <text x="504" y="98" class="label-jp">技術・保安・統括本部</text>
   <text x="504" y="130" class="label-main">SYSTEMS ARCHITECTURE</text>
@@ -156,8 +156,9 @@
   <rect x="504" y="168" width="350" height="1" fill="#E2E5EB"/>
 
   <text x="504" y="190" class="label-mono">OPERATOR: VICTOR &quot;HUGH&quot; RAMOS // CHIEF ARCHITECT</text>
-  <text x="504" y="210" class="label-mono">DIRECTIVE: BUILD · REFACTOR · HARDEN · AUDIT</text>
-  <text x="504" y="230" class="label-mono">DEPLOYMENT: SOBERANO // 2026.Q4 // SYSTEM ACTIVE</text>
+  <text x="504" y="208" class="label-mono">CO-ARCHITECT: CAPRI // SYNTHETIC NODE</text>
+  <text x="504" y="226" class="label-mono">DIRECTIVE: BUILD · REFACTOR · HARDEN · AUDIT</text>
+  <text x="504" y="244" class="label-mono">DEPLOYMENT: SOBERANO // 2026.Q4 // SYSTEM ACTIVE</text>
 
   <!-- Bottom Editorial HUD Bar -->
   <rect x="8" y="274" width="892" height="26" fill="#FFFFFF"/>
